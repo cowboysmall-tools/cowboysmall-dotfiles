@@ -31,7 +31,7 @@
   "nvim-lspconfig": { "branch": "master", "commit": "06aa01dd2fbc5ae0b0da17789c04d1a2c793e731" },
   "nvim-newfile.nvim": { "branch": "main", "commit": "80245143cf30ddd98bd953fdd4b23f985ae624e5" },
   "nvim-tree.lua": { "branch": "master", "commit": "63b7330372413763319678e97cd8fba525d64994" },
-  "nvim-treesitter": { "branch": "main", "commit": "d3b72927d068ca6d30a7e2abf2eea660a14414a9" },
+  "nvim-treesitter": { "branch": "main", "commit": "5cd21b87616e532f40c0dea11ec35b42e3301d17" },
   "nvim-vtsls": { "branch": "main", "commit": "0b5f73c9e50ce95842ea07bb3f05c7d66d87d14a" },
   "nvim-web-devicons": { "branch": "master", "commit": "55ded669f2adc8bbf486a2f1a4c27e25d67f0e5e" },
   "otter.nvim": { "branch": "main", "commit": "0c8ee9b6744e499406ae7da7ca75e753a8ee0698" },
@@ -41,7 +41,7 @@
   "spring-boot.nvim": { "branch": "main", "commit": "218c0c26c14d99feca778e4d13f5ec3e8b1b60f0" },
   "telescope.nvim": { "branch": "master", "commit": "1e1bab730218eaf97fce743be3f56e51075928ac" },
   "ui": { "branch": "v3.0", "commit": "efb7edef6789548fd02ac88b8d47b3e344031c53" },
-  "vimtex": { "branch": "master", "commit": "2448688ea2b1cb734a2cb2e9e2d9e4dfc8df603c" },
+  "vimtex": { "branch": "master", "commit": "42873e106035627818982e739faf124a660d84d8" },
   "volt": { "branch": "main", "commit": "4351c5cd790a0d39491c4d5c75dd62d7db3d3414" },
   "which-key.nvim": { "branch": "main", "commit": "3aab2147e74890957785941f0c1ad87d0a44c15a" },
   "zig-lamp": { "branch": "main", "commit": "766f2f6648c04969c0b9ba13ebb9908ea082df00" }
