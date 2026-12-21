@@ -1,7 +1,7 @@
 {
   "LuaSnip": { "branch": "master", "commit": "8f449f085441b134cc7c14f7b4cb55b881f6871a" },
   "NvChad": { "branch": "v2.5", "commit": "87d6a41ec07ab995de912a892749b6b4805ad2b3" },
-  "R.nvim": { "branch": "main", "commit": "ba2ae4fcc72f1b9734478680fd310623dadb6947" },
+  "R.nvim": { "branch": "main", "commit": "68ecb8237ee6d2fc9acfc40c5f6a23b509bd9c50" },
   "base46": { "branch": "v3.0", "commit": "d870ec89a7b2f28c4accce515f97b7bcc5b9d200" },
   "clangd_extensions.nvim": { "branch": "main", "commit": "78c2ecd659d54972be17aa6ba2deac3c53223b80" },
   "cmp-async-path": { "branch": "main", "commit": "98185a91d49ff5dd249aebf2f7456e18063fa2a0" },
